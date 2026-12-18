@@ -171,14 +171,14 @@ def office_work():
 
 office_work()
 
-# def test(func):
-#     def checking():
-#         print("decorator checking")
-#         # checking()
-#         # office_work()
-#         func()
-#     return checking
-# @test
-# def office_work():
-#     print("doing office work ")
-# office_work()
+def test(func):
+    def checking():
+        print("decorator checking")
+        # checking()
+        # office_work()
+        func()
+    return checking
+@test
+def office_work():
+    print("doing office work ")
+office_work()
