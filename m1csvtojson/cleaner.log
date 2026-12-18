@@ -1,0 +1,14 @@
+2026-12-17 12:38:20,449 WARNING Customer 5 rejected: age is not a number
+2026-12-17 12:38:20,449 WARNING Customer 6 rejected: age is above 120
+2026-12-17 12:38:20,449 WARNING Customer 7 rejected: wrong number of values
+2026-12-17 12:47:35,172 WARNING Customer 5 rejected: age is not a number
+2026-12-17 12:47:35,173 WARNING Customer 6 rejected: age is above 120
+2026-12-17 12:47:35,173 WARNING Customer 7 rejected: wrong number of values
+2026-12-17 12:48:08,399 WARNING Customer 5 rejected: age is not a number
+2026-12-17 12:48:08,399 WARNING Customer 6 rejected: age is above 120
+2026-12-17 12:48:08,399 WARNING Customer 7 rejected: wrong number of values
+2026-12-17 12:48:22,321 WARNING Customer 5 rejected: age is not a number
+2026-12-17 12:48:22,330 WARNING Customer 6 rejected: age is above 120
+2026-12-17 12:48:22,331 WARNING Customer 7 rejected: wrong number of values
+2026-12-17 13:23:10,277 ERROR Missing column: 'email'
+2026-12-17 13:23:51,356 ERROR File is not UTF-8 text: D:\Learning AI\m1csvtojson\bad_encoding.csv
