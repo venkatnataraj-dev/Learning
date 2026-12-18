@@ -159,26 +159,26 @@
 # except customEception as e:
 #     print(f"Custom Exception: {e}")
 
-# def security_guard(test):
-#     def check():
-#         print("Guard: Checking ID... OK ✅")
-#         test()
-#     return check
+def security_guard(test):
+    def check():
+        print("Guard: Checking ID... OK ✅")
+        test()
+    return check
 
-# @security_guard
-# def office_work():
-#     print("Doing office work 💻")
-
-# office_work()
-
-def test(func):
-    def checking():
-        print("decorator checking")
-        # checking()
-        # office_work()
-        func()
-    return checking
-@test
+@security_guard
 def office_work():
-    print("doing office work")
+    print("Doing office work 💻")
+
 office_work()
+
+# def test(func):
+#     def checking():
+#         print("decorator checking")
+#         # checking()
+#         # office_work()
+#         func()
+#     return checking
+# @test
+# def office_work():
+#     print("doing office work ")
+# office_work()
