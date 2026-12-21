@@ -2,7 +2,7 @@
 # result = m1.add(5, 3)
 # print(result)
 
-from module1  import add, subtract
+from basics.module1  import add, subtract
 result1 = add(10, 5)
 result2 = subtract(10, 5)
 print("Addition:", result1)
